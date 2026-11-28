@@ -15,11 +15,11 @@ Most of my development happens in private repositories, so public code is only o
 
 ## What I Do
 
-- Build cross-platform applications with Flutter and Dart
-- Develop responsive web applications and product interfaces
-- Create dashboards, admin tools, and business workflows
-- Integrate cloud backends, authentications, and AI services
-- Take products from early prototype through deployment
+- Build cross-platform applications with Flutter and Dart.
+- Develop responsive web applications and product interfaces.
+- Create dashboards, admin tools, and business workflows.
+- Integrate cloud backends, authentications, and AI services.
+- Take products from early prototype through deployment.
 
 ## Tech Stack
 
