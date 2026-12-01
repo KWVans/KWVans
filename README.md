@@ -11,7 +11,7 @@
 
 I’m Kelvin Selase, known on GitHub as MorningStar_Vans (KWVans). I’m a Flutter developer focused on building cross-platform mobile applications with Dart. I also work across web applications, business tools, and AI-powered products.
 
-Most of my development happens in private repositories, so public code is only one part of my work. My GitHub contribution activity can show private contributions in aggregate without revealing repository names or code.
+Most of my developments happens in private repositories, so public code is only one part of my work. My GitHub contributions activity can show private contributions in aggregate without revealing repository names or code.
 
 ## What I Do
 
