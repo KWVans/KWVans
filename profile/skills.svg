@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="548" viewBox="0 0 1000 548" role="img" aria-labelledby="title desc">
+  <title id="title">Kelvin Selase's skills</title>
+  <desc id="desc">Circular skill icons for Flutter, Dart, Firebase, web development, backend, AI, and deployment tools.</desc>
+  <rect x="1" y="1" width="998" height="546" rx="18" fill="#0d1117" stroke="#30363d"/>
+  <text x="26" y="34" fill="#e6edf3" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">SKILLS &amp; TOOLKIT</text>
+  <g fill="#161b22" stroke="#30363d">
+    <rect x="20" y="50" width="470" height="145" rx="14"/>
+    <rect x="510" y="50" width="470" height="145" rx="14"/>
+    <rect x="20" y="207" width="470" height="145" rx="14"/>
+    <rect x="510" y="207" width="470" height="145" rx="14"/>
+    <rect x="20" y="364" width="960" height="164" rx="14"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g fill="#e6edf3" font-size="13" font-weight="700">
+      <text x="40" y="76">Mobile Development</text>
+      <text x="530" y="76">Web Development</text>
+      <text x="40" y="233">Backend &amp; Data</text>
+      <text x="530" y="233">AI Integration</text>
+      <text x="40" y="390">Tools &amp; Deployment</text>
+    </g>
+    <g text-anchor="middle" font-size="10" fill="#c9d1d9">
+      <g transform="translate(115 119)"><circle r="25" fill="#142942" stroke="#54d6ff" stroke-width="2"/><text y="5" fill="#54d6ff" font-size="14" font-weight="700">F</text><text y="48">Flutter</text></g>
+      <g transform="translate(255 119)"><circle r="25" fill="#142942" stroke="#54d6ff" stroke-width="2"/><text y="5" fill="#54d6ff" font-size="14" font-weight="700">D</text><text y="48">Dart</text></g>
+      <g transform="translate(395 119)"><circle r="25" fill="#30251a" stroke="#ffc078" stroke-width="2"/><text y="5" fill="#ffc078" font-size="12" font-weight="700">FB</text><text y="48">Firebase</text></g>
+      <g transform="translate(560 119)"><circle r="25" fill="#142942" stroke="#54d6ff" stroke-width="2"/><text y="5" fill="#54d6ff" font-size="14" font-weight="700">R</text><text y="48">React</text></g>
+      <g transform="translate(650 119)"><circle r="25" fill="#1c2128" stroke="#8b949e" stroke-width="2"/><text y="5" fill="#e6edf3" font-size="14" font-weight="700">N</text><text y="48">Next.js</text></g>
+      <g transform="translate(740 119)"><circle r="25" fill="#142942" stroke="#79c0ff" stroke-width="2"/><text y="5" fill="#79c0ff" font-size="10" font-weight="700">TS</text><text y="48">TypeScript</text></g>
+      <g transform="translate(830 119)"><circle r="25" fill="#30251a" stroke="#ffc078" stroke-width="2"/><text y="5" fill="#ffc078" font-size="10" font-weight="700">JS</text><text y="48">JavaScript</text></g>
+      <g transform="translate(920 119)"><circle r="25" fill="#142f32" stroke="#73ddb2" stroke-width="2"/><text y="5" fill="#73ddb2" font-size="10" font-weight="700">TW</text><text y="48">Tailwind</text></g>
+      <g transform="translate(70 276)"><circle r="25" fill="#30251a" stroke="#ffc078" stroke-width="2"/><text y="5" fill="#ffc078" font-size="10" font-weight="700">PY</text><text y="48">Python</text></g>
+      <g transform="translate(160 276)"><circle r="25" fill="#173326" stroke="#73ddb2" stroke-width="2"/><text y="5" fill="#73ddb2" font-size="10" font-weight="700">ND</text><text y="48">Node.js</text></g>
+      <g transform="translate(250 276)"><circle r="25" fill="#30251a" stroke="#ffc078" stroke-width="2"/><text y="5" fill="#ffc078" font-size="11" font-weight="700">H</text><text y="48">Hono</text></g>
+      <g transform="translate(340 276)"><circle r="25" fill="#1c2128" stroke="#8b949e" stroke-width="2"/><text y="5" fill="#e6edf3" font-size="10" font-weight="700">EX</text><text y="48">Express</text></g>
+      <g transform="translate(430 276)"><circle r="25" fill="#173326" stroke="#73ddb2" stroke-width="2"/><text y="5" fill="#73ddb2" font-size="10" font-weight="700">SB</text><text y="48">Supabase</text></g>
+      <g transform="translate(610 276)"><circle r="25" fill="#142942" stroke="#79c0ff" stroke-width="2"/><text y="5" fill="#79c0ff" font-size="10" font-weight="700">AI</text><text y="48">Google AI</text></g>
+      <g transform="translate(745 276)"><circle r="25" fill="#1b1b3a" stroke="#a78bfa" stroke-width="2"/><text y="5" fill="#a78bfa" font-size="11" font-weight="700">G</text><text y="48">Gemini</text></g>
+      <g transform="translate(880 276)"><circle r="25" fill="#142942" stroke="#79c0ff" stroke-width="2"/><text y="5" fill="#79c0ff" font-size="10" font-weight="700">GK</text><text y="48">Genkit</text></g>
+      <g transform="translate(320 443)"><circle r="25" fill="#30251a" stroke="#ffc078" stroke-width="2"/><text y="5" fill="#ffc078" font-size="10" font-weight="700">git</text><text y="48">Git</text></g>
+      <g transform="translate(440 443)"><circle r="25" fill="#30251a" stroke="#ffc078" stroke-width="2"/><text y="5" fill="#ffc078" font-size="10" font-weight="700">CF</text><text y="48">Cloudflare</text></g>
+      <g transform="translate(560 443)"><circle r="25" fill="#142f32" stroke="#73ddb2" stroke-width="2"/><text y="5" fill="#73ddb2" font-size="10" font-weight="700">N</text><text y="48">Netlify</text></g>
+      <g transform="translate(680 443)"><circle r="25" fill="#1c2128" stroke="#8b949e" stroke-width="2"/><text y="5" fill="#e6edf3" font-size="10" font-weight="700">V</text><text y="48">Vercel</text></g>
+    </g>
+  </g>
+</svg>
