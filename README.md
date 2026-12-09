@@ -128,7 +128,7 @@ Some of these projects are private, so the descriptions below share their purpos
   <tr>
     <td width="50%" valign="top">
       <h3>🍽️ Food Delivery Marketplace</h3>
-      <p>Backend services coordinating customer, vendor, and driver workflows, payments, and notifications.</p>
+      <p>Backend services coordinating customer, vendor, and driver workflows, payments, and in app & sms notifications.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🧩 Internal Management Tools</h3>
@@ -138,7 +138,7 @@ Some of these projects are private, so the descriptions below share their purpos
   <tr>
     <td width="50%" valign="top">
       <h3>📦 Multi-Organization Inventory</h3>
-      <p>Inventory, onboarding, organization management, stock and access workflows for multiple teams.</p>
+      <p>Inventory, onboarding, invoicing, bookkeeping organization management, stock and access workflows for multiple teams.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🎙️ AI Voice Experiences</h3>
