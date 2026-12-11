@@ -1,15 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title desc">
-  <title id="title">How I work</title>
-  <desc id="desc">Four principles: understand the problem, build for maintainability, iterate in small steps, and validate before shipping.</desc>
-  <defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#56d4ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-  <rect x="1" y="1" width="998" height="208" rx="16" fill="#0d1117" stroke="#30363d"/>
-  <text x="28" y="36" fill="#e6edf3" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.3">MY PRINCIPLES</text>
-  <path d="M117 91H883" stroke="#30363d" stroke-width="2"/>
-  <path d="M117 91H883" stroke="url(#line)" stroke-width="2" opacity=".75"/>
-  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
-    <g transform="translate(130 91)"><circle r="23" fill="#142942" stroke="#56d4ff"/><text y="6" fill="#56d4ff" font-size="17" font-weight="700">01</text><text y="55" fill="#f0f6fc" font-size="14" font-weight="700">Understand</text><text y="76" fill="#8b949e" font-size="11">Start with the user need</text></g>
-    <g transform="translate(377 91)"><circle r="23" fill="#1b1b3a" stroke="#8b8cff"/><text y="6" fill="#a5a6ff" font-size="17" font-weight="700">02</text><text y="55" fill="#f0f6fc" font-size="14" font-weight="700">Keep it clear</text><text y="76" fill="#8b949e" font-size="11">Make code easy to evolve</text></g>
-    <g transform="translate(624 91)"><circle r="23" fill="#1b2c26" stroke="#56c596"/><text y="6" fill="#73ddb2" font-size="17" font-weight="700">03</text><text y="55" fill="#f0f6fc" font-size="14" font-weight="700">Iterate</text><text y="76" fill="#8b949e" font-size="11">Build in focused steps</text></g>
-    <g transform="translate(871 91)"><circle r="23" fill="#30251a" stroke="#f0aa61"/><text y="6" fill="#ffc078" font-size="17" font-weight="700">04</text><text y="55" fill="#f0f6fc" font-size="14" font-weight="700">Validate &amp; ship</text><text y="76" fill="#8b949e" font-size="11">Check flows, then improve</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">My Principles</title>
+  <desc id="desc">Four principles: understand the need, keep work maintainable, build in small steps, and validate before shipping.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#56d4ff"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="258" rx="18" fill="#0d1117" stroke="#30363d"/>
+  <text x="26" y="34" fill="#e6edf3" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">MY PRINCIPLES</text>
+  <text x="26" y="56" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="13">A practical approach to building useful, dependable products.</text>
+  <rect x="24" y="76" width="226" height="160" rx="14" fill="#111820" stroke="#28465b"/>
+  <rect x="24" y="76" width="226" height="3" rx="1.5" fill="#56d4ff"/>
+  <rect x="266" y="76" width="226" height="160" rx="14" fill="#151522" stroke="#39375f"/>
+  <rect x="266" y="76" width="226" height="3" rx="1.5" fill="#a5a6ff"/>
+  <rect x="508" y="76" width="226" height="160" rx="14" fill="#111a17" stroke="#29483b"/>
+  <rect x="508" y="76" width="226" height="3" rx="1.5" fill="#73ddb2"/>
+  <rect x="750" y="76" width="226" height="160" rx="14" fill="#1b1712" stroke="#55402a"/>
+  <rect x="750" y="76" width="226" height="3" rx="1.5" fill="#ffc078"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <circle cx="52" cy="108" r="17" fill="#142942" stroke="#56d4ff"/>
+    <text x="52" y="113" text-anchor="middle" fill="#56d4ff" font-size="12" font-weight="700">01</text>
+    <text x="42" y="151" fill="#f0f6fc" font-size="15" font-weight="700">Understand the need</text>
+    <text x="42" y="178" fill="#aeb8c2" font-size="12.5">Learn the user’s goal and</text><text x="42" y="197" fill="#aeb8c2" font-size="12.5">the problem behind it.</text>
+
+    <circle cx="294" cy="108" r="17" fill="#1b1b3a" stroke="#a5a6ff"/>
+    <text x="294" y="113" text-anchor="middle" fill="#a5a6ff" font-size="12" font-weight="700">02</text>
+    <text x="284" y="151" fill="#f0f6fc" font-size="15" font-weight="700">Keep it maintainable</text>
+    <text x="284" y="178" fill="#aeb8c2" font-size="12.5">Use clear boundaries and</text><text x="284" y="197" fill="#aeb8c2" font-size="12.5">predictable state.</text>
+
+    <circle cx="536" cy="108" r="17" fill="#1b2c26" stroke="#73ddb2"/>
+    <text x="536" y="113" text-anchor="middle" fill="#73ddb2" font-size="12" font-weight="700">03</text>
+    <text x="526" y="151" fill="#f0f6fc" font-size="15" font-weight="700">Build in small steps</text>
+    <text x="526" y="178" fill="#aeb8c2" font-size="12.5">Ship focused increments,</text><text x="526" y="197" fill="#aeb8c2" font-size="12.5">then learn and adjust early.</text>
+
+    <circle cx="778" cy="108" r="17" fill="#30251a" stroke="#ffc078"/>
+    <text x="778" y="113" text-anchor="middle" fill="#ffc078" font-size="12" font-weight="700">04</text>
+    <text x="768" y="151" fill="#f0f6fc" font-size="15" font-weight="700">Validate &amp; ship</text>
+    <text x="768" y="178" fill="#aeb8c2" font-size="12.5">Check key user flows,</text><text x="768" y="197" fill="#aeb8c2" font-size="12.5">then improve from feedback.</text>
   </g>
 </svg>
