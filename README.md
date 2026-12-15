@@ -45,18 +45,9 @@ Most of my developments happens in private repositories, so public code is only 
 
 ## Flutter Focus
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧭 State Management</h3>
-      <p>Keep state changes predictable, UI responsive, and data flow easy to follow.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏗️ App Architecture</h3>
-      <p>Organize features into clear boundaries so screens, business logics, and data access can evolve independently.</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./profile/flutter-focus.svg" width="100%" alt="Flutter focus: predictable state management and clear app architecture" />
+</p>
 
 ## Project Workflow
 

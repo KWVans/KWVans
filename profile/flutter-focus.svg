@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" role="img" aria-labelledby="title desc">
+  <title id="title">Flutter Focus</title>
+  <desc id="desc">Kelvin’s Flutter focus areas: predictable state management that keeps the UI responsive, and clear app architecture that separates screens, feature logic, and data services.</desc>
+  <rect x="1" y="1" width="998" height="368" rx="18" fill="#0d1117" stroke="#30363d"/>
+  <text x="26" y="34" fill="#e6edf3" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">FLUTTER FOCUS</text>
+  <text x="26" y="56" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="13">Building cross-platform apps with clear state flow and architecture that can grow.</text>
+  <rect x="24" y="78" width="466" height="270" rx="14" fill="#111820" stroke="#28465b"/>
+  <rect x="24" y="78" width="466" height="3" rx="1.5" fill="#56d4ff"/>
+  <rect x="510" y="78" width="466" height="270" rx="14" fill="#151522" stroke="#39375f"/>
+  <rect x="510" y="78" width="466" height="3" rx="1.5" fill="#a5a6ff"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <circle cx="52" cy="108" r="16" fill="#142942" stroke="#56d4ff"/><text x="52" y="113" text-anchor="middle" fill="#56d4ff" font-size="11" font-weight="700">01</text>
+    <text x="78" y="113" fill="#f0f6fc" font-size="16" font-weight="700">State Management</text>
+    <text x="48" y="138" fill="#aeb8c2" font-size="12">Keep behavior predictable and screens responsive.</text>
+    <rect x="50" y="158" width="102" height="54" rx="10" fill="#142942" stroke="#2d5572"/>
+    <rect x="206" y="158" width="102" height="54" rx="10" fill="#1b1b3a" stroke="#474680"/>
+    <rect x="362" y="158" width="102" height="54" rx="10" fill="#1b2c26" stroke="#35634e"/>
+    <text x="101" y="190" text-anchor="middle" fill="#8edfff" font-size="13" font-weight="700">UI</text>
+    <text x="257" y="190" text-anchor="middle" fill="#c0c1ff" font-size="13" font-weight="700">STATE</text>
+    <text x="413" y="190" text-anchor="middle" fill="#9de7c6" font-size="13" font-weight="700">DATA</text>
+    <path d="M160 185h36m-5-5 5 5-5 5M316 185h36m-5-5 5 5-5 5" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="241" fill="#c9d1d9" font-size="12">Make data flow easy to follow,</text>
+    <text x="48" y="260" fill="#c9d1d9" font-size="12">from user action to updated screen.</text>
+    <rect x="48" y="284" width="156" height="28" rx="14" fill="#142942" stroke="#28465b"/><text x="126" y="302" text-anchor="middle" fill="#8edfff" font-size="11">Predictable updates</text>
+    <rect x="214" y="284" width="126" height="28" rx="14" fill="#142942" stroke="#28465b"/><text x="277" y="302" text-anchor="middle" fill="#8edfff" font-size="11">Testable logic</text>
+
+    <circle cx="538" cy="108" r="16" fill="#1b1b3a" stroke="#a5a6ff"/><text x="538" y="113" text-anchor="middle" fill="#a5a6ff" font-size="11" font-weight="700">02</text>
+    <text x="564" y="113" fill="#f0f6fc" font-size="16" font-weight="700">App Architecture</text>
+    <text x="534" y="138" fill="#aeb8c2" font-size="12">Give each part a clear responsibility.</text>
+    <rect x="574" y="156" width="338" height="34" rx="8" fill="#1b1b3a" stroke="#39375f"/>
+    <rect x="574" y="204" width="338" height="34" rx="8" fill="#1b1b3a" stroke="#39375f"/>
+    <rect x="574" y="252" width="338" height="34" rx="8" fill="#1b1b3a" stroke="#39375f"/>
+    <text x="743" y="178" text-anchor="middle" fill="#c7c7ff" font-size="12" font-weight="600">Screens &amp; presentation</text>
+    <text x="743" y="226" text-anchor="middle" fill="#c7c7ff" font-size="12" font-weight="600">Feature logic</text>
+    <text x="743" y="274" text-anchor="middle" fill="#c7c7ff" font-size="12" font-weight="600">Data &amp; services</text>
+    <path d="M743 191v9m-4-4 4 4 4-4M743 239v9m-4-4 4 4 4-4" fill="none" stroke="#8b8cff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="534" y="316" fill="#c9d1d9" font-size="12">Clear boundaries make features easier to change</text>
+    <text x="534" y="333" fill="#c9d1d9" font-size="12">without tangling the rest of the app.</text>
+  </g>
+</svg>
